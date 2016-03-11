@@ -8,7 +8,7 @@ Monitoring on [website](http://basil.sayan.ee/)
 
 | Sleep duration (sec)  | Start | End | Theory value | Experiment value
 | ------------- | ------------- |  ------------- | ------------- | ------------- | 
-| 20  | **Date:** 10 March 6:12pm, **Voltage:** 4.08V, **State of Charge:** 87  | *to be filled*  | 5.2 days | *To be filled* |
+| 20  | **Date:** 10 March 6:12pm<br>**Voltage:** 4.08V<br>**State of Charge:** 87%  | *to be filled*  | 5.2 days | *To be filled* |
 
 
 
