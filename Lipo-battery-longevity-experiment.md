@@ -10,11 +10,11 @@ Monitoring on [website](http://basil.sayan.ee/)
 
 `Battery capacity 2000mAh / 16mA = 125 hours = 5.2 days`
 
-| Battery | Sleep | Start | End | Theory value | Experiment value
+| Battery Capacity (mAh) | Sleep | Start | End | Theory value | Experiment value
 | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | 
-| 2000mAh | 20s | **Date:** 10 March 6:12pm<br>**Voltage:** 4.08V<br>**State of Charge:** 87%  | **Date:** 13 March 3:14am<br>**Voltage:** 3V<br>**State of Charge:** 0%  | 5.2 days | 2.5 days |
-| 2000mAh | 1 hour | **Date:** 13 March 10pm<br>**Voltage:** 4.2V<br>**State of Charge:** 99.1%  | **Date:** 3 April 7pm<br>**Voltage:** 3.6V<br>**State of Charge:** 5.9% | 15.4 months | 1 month |
-| 1200mAh | 4 hours | **Date:** 3 April 8pm<br>**Voltage:** 4.2V<br>**State of Charge:** 99.1%  |  | 17 months |  |
+| 2000 | 20s | **Date:** 10 March 6:12pm<br>**Voltage:** 4.08V<br>**State of Charge:** 87%  | **Date:** 13 March 3:14am<br>**Voltage:** 3V<br>**State of Charge:** 0%  | 5.2 days | 2.5 days |
+| 2000 | 1 hour | **Date:** 13 March 10pm<br>**Voltage:** 4.2V<br>**State of Charge:** 99.1%  | **Date:** 3 April 7pm<br>**Voltage:** 3.6V<br>**State of Charge:** 5.9% | 15.4 months | 1 month |
+| 1200 | 4 hours | **Date:** 3 April 8pm<br>**Voltage:** 4.2V<br>**State of Charge:** 99.1%  |  | 17 months |  |
 
 
 
